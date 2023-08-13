@@ -19,7 +19,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sam/controlnet-seg |  |  |
 | /infinite_image_browsing/copy_files |  |  |
 | /sam/sam-predict |  |  |
-| /sdapi/v1/png-info |  |  |
+| /sdapi/v1/png-info | √ |  |
 | /infinite_image_browsing/check_path_exists |  |  |
 | /infinite_image_browsing/db/toggle_custom_tag_to_img |  |  |
 | /sdapi/v1/interrogate |  |  |
