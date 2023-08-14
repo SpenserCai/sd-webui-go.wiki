@@ -4,13 +4,13 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 16**  **Checked API Count: 8**
+ **Total API Count: 79** **Supported API Count: 17**  **Checked API Count: 11**
 
 
 | API Path | Supported | Checked |
 | :----: | :----: | :----: |
 | /infinite_image_browsing/db/add_custom_tag |  |  |
-| /sam/sam-model |  |  |
+| /sam/sam-model |  | √ |
 | /infinite_image_browsing/file |  |  |
 | /sd_extra_networks/metadata |  |  |
 | /sd_extra_networks/thumb |  |  |
@@ -19,7 +19,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /t2v/version |  |  |
 | /sam/dilate-mask | √ |  |
 | /sdapi/v1/progress | √ |  |
-| /sdapi/v1/sd-models | √ |  |
+| /sdapi/v1/sd-models | √ | √ |
 | /infinite_image_browsing/db/img_selected_custom_tag |  |  |
 | /infinite_image_browsing/hello |  |  |
 | /infinite_image_browsing/global_setting |  |  |
@@ -67,7 +67,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sd_extra_networks/get-single-card |  |  |
 | /app_id | √ |  |
 | /reset | √ | √ |
-| /sam/heartbeat |  |  |
+| /sam/heartbeat | √ | √ |
 | /config |  |  |
 | /infinite_image_browsing/db/remove_custom_tag_from_img |  |  |
 | /infinite_image_browsing/db/match_images_by_tags |  |  |
