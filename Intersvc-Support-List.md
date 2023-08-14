@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 12**  **Checked API Count: 8**
+ **Total API Count: 79** **Supported API Count: 15**  **Checked API Count: 8**
 
 
 | API Path | Supported | Checked |
@@ -18,7 +18,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/face-restorers |  |  |
 | /t2v/version |  |  |
 | /sam/dilate-mask | √ |  |
-| /sdapi/v1/progress |  |  |
+| /sdapi/v1/progress | √ |  |
 | /sdapi/v1/sd-models |  |  |
 | /infinite_image_browsing/db/img_selected_custom_tag |  |  |
 | /infinite_image_browsing/hello |  |  |
@@ -33,7 +33,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/scripts |  |  |
 | /sdapi/v1/script-info |  |  |
 | /sam/category-mask | √ |  |
-| /queue/status |  |  |
+| /queue/status | √ |  |
 | /sam/dino-predict | √ |  |
 | /infinite_image_browsing/mkdirs |  |  |
 | /sdapi/v1/img2img | √ | √ |
@@ -65,7 +65,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/delete_files |  |  |
 | /infinite_image_browsing |  |  |
 | /sd_extra_networks/get-single-card |  |  |
-| /app_id |  |  |
+| /app_id | √ |  |
 | /reset | √ | √ |
 | /sam/heartbeat |  |  |
 | /config |  |  |
