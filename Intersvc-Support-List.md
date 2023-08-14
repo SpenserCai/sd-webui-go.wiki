@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 18**  **Checked API Count: 11**
+ **Total API Count: 79** **Supported API Count: 23**  **Checked API Count: 11**
 
 
 | API Path | Supported | Checked |
@@ -14,7 +14,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/file |  |  |
 | /sd_extra_networks/metadata |  |  |
 | /sd_extra_networks/thumb |  |  |
-| /sdapi/v1/hypernetworks |  |  |
+| /sdapi/v1/hypernetworks | √ |  |
 | /sdapi/v1/face-restorers |  |  |
 | /t2v/version |  |  |
 | /sam/dilate-mask | √ |  |
@@ -23,7 +23,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/db/img_selected_custom_tag |  |  |
 | /infinite_image_browsing/hello |  |  |
 | /infinite_image_browsing/global_setting |  |  |
-| /sdapi/v1/samplers |  |  |
+| /sdapi/v1/samplers | √ |  |
 | /rembg | √ | √ |
 | /infinite_image_browsing/db/search_by_substr |  |  |
 | /infinite_image_browsing/open_folder |  |  |
@@ -55,11 +55,11 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/png-info | √ | √ |
 | /infinite_image_browsing/check_path_exists |  |  |
 | /infinite_image_browsing/db/toggle_custom_tag_to_img |  |  |
-| /sdapi/v1/embeddings |  |  |
+| /sdapi/v1/embeddings | √ |  |
 | /sdapi/v1/interrogate |  |  |
 | /sdapi/v1/prompt-styles |  |  |
 | /infinite_image_browsing/gen_info_completed |  |  |
-| /sdapi/v1/upscalers |  |  |
+| /sdapi/v1/upscalers | √ |  |
 | /controlnet/module_list |  |  |
 | /infinite_image_browsing/db/expired_dirs |  |  |
 | /infinite_image_browsing/delete_files |  |  |
@@ -74,7 +74,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /internal/quicksettings-hint |  |  |
 | /sdapi/v1/extra-single-image | √ | √ |
 | /infinite_image_browsing/image-thumbnail |  |  |
-| /sdapi/v1/sd-vae |  |  |
+| /sdapi/v1/sd-vae | √ |  |
 | /startup-events |  |  |
 | /sdapi/v1/latent-upscale-modes |  |  |
 | /deoldify/image | √ | √ |
