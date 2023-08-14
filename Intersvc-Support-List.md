@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 15**  **Checked API Count: 8**
+ **Total API Count: 79** **Supported API Count: 16**  **Checked API Count: 8**
 
 
 | API Path | Supported | Checked |
@@ -19,7 +19,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /t2v/version |  |  |
 | /sam/dilate-mask | √ |  |
 | /sdapi/v1/progress | √ |  |
-| /sdapi/v1/sd-models |  |  |
+| /sdapi/v1/sd-models | √ |  |
 | /infinite_image_browsing/db/img_selected_custom_tag |  |  |
 | /infinite_image_browsing/hello |  |  |
 | /infinite_image_browsing/global_setting |  |  |
