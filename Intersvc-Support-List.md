@@ -4,13 +4,13 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 17**  **Checked API Count: 11**
+ **Total API Count: 79** **Supported API Count: 18**  **Checked API Count: 11**
 
 
 | API Path | Supported | Checked |
 | :----: | :----: | :----: |
 | /infinite_image_browsing/db/add_custom_tag |  |  |
-| /sam/sam-model |  | √ |
+| /sam/sam-model | √ | √ |
 | /infinite_image_browsing/file |  |  |
 | /sd_extra_networks/metadata |  |  |
 | /sd_extra_networks/thumb |  |  |
