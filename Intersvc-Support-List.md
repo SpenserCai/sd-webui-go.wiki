@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 23**  **Checked API Count: 11**
+ **Total API Count: 79** **Supported API Count: 28**  **Checked API Count: 11**
 
 
 | API Path | Supported | Checked |
@@ -28,7 +28,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/db/search_by_substr |  |  |
 | /infinite_image_browsing/open_folder |  |  |
 | /sdapi/v1/realesrgan-models |  |  |
-| /controlnet/settings |  |  |
+| /controlnet/settings | √ |  |
 | /infinite_image_browsing/db/basic_info |  |  |
 | /sdapi/v1/scripts |  |  |
 | /sdapi/v1/script-info |  |  |
@@ -38,10 +38,10 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/mkdirs |  |  |
 | /sdapi/v1/img2img | √ | √ |
 | /sdapi/v1/memory |  |  |
-| /controlnet/model_list |  |  |
+| /controlnet/model_list | √ |  |
 | /token |  |  |
 | /sdapi/v1/cmd-flags |  |  |
-| /controlnet/detect |  |  |
+| /controlnet/detect | √ |  |
 | /internal/progress |  |  |
 | /t2v/api_version |  |  |
 | /infinite_image_browsing/files |  |  |
@@ -50,7 +50,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /login_check |  |  |
 | /sam/sam-predict | √ |  |
 | /user |  |  |
-| /controlnet/version |  |  |
+| /controlnet/version | √ |  |
 | /info |  |  |
 | /sdapi/v1/png-info | √ | √ |
 | /infinite_image_browsing/check_path_exists |  |  |
@@ -60,7 +60,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/prompt-styles |  |  |
 | /infinite_image_browsing/gen_info_completed |  |  |
 | /sdapi/v1/upscalers | √ |  |
-| /controlnet/module_list |  |  |
+| /controlnet/module_list | √ |  |
 | /infinite_image_browsing/db/expired_dirs |  |  |
 | /infinite_image_browsing/delete_files |  |  |
 | /infinite_image_browsing |  |  |
