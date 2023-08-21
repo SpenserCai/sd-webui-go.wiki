@@ -4,14 +4,14 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 28**  **Checked API Count: 13**
+ **Total API Count: 79** **Supported API Count: 32**  **Checked API Count: 13**
 
 
 | API Path | Supported | Checked |
 | :----: | :----: | :----: |
 | /sam/heartbeat | √ | √ |
 | /sdapi/v1/prompt-styles |  |  |
-| /sdapi/v1/face-restorers |  |  |
+| /sdapi/v1/face-restorers | √ |  |
 | /sdapi/v1/extra-batch-images | √ | √ |
 | /internal/quicksettings-hint |  |  |
 | /infinite_image_browsing/gen_info_completed |  |  |
@@ -50,7 +50,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sam/dino-predict | √ |  |
 | /controlnet/model_list | √ |  |
 | /sdapi/v1/embeddings | √ |  |
-| /sdapi/v1/memory |  |  |
+| /sdapi/v1/memory | √ |  |
 | /infinite_image_browsing |  |  |
 | /startup-events |  |  |
 | /infinite_image_browsing/db/toggle_custom_tag_to_img |  |  |
@@ -66,9 +66,9 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/interrogate |  |  |
 | /sdapi/v1/latent-upscale-modes |  |  |
 | /sdapi/v1/png-info | √ | √ |
-| /sdapi/v1/script-info |  |  |
+| /sdapi/v1/script-info | √ |  |
 | /infinite_image_browsing/open_folder |  |  |
-| /sdapi/v1/scripts |  |  |
+| /sdapi/v1/scripts | √ |  |
 | /sam/sam-predict | √ |  |
 | /controlnet/version | √ |  |
 | /controlnet/detect | √ | √ |
