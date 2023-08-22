@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 79** **Supported API Count: 32**  **Checked API Count: 13**
+ **Total API Count: 81** **Supported API Count: 34**  **Checked API Count: 13**
 
 
 | API Path | Supported | Checked |
@@ -39,6 +39,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/check_path_exists |  |  |
 | /infinite_image_browsing/file |  |  |
 | /infinite_image_browsing/db/expired_dirs |  |  |
+| /roop/image | √ |  |
 | /infinite_image_browsing/global_setting |  |  |
 | /infinite_image_browsing/hello |  |  |
 | /sdapi/v1/extra-single-image | √ | √ |
@@ -68,6 +69,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/png-info | √ | √ |
 | /sdapi/v1/script-info | √ |  |
 | /infinite_image_browsing/open_folder |  |  |
+| /roop/models | √ |  |
 | /sdapi/v1/scripts | √ |  |
 | /sam/sam-predict | √ |  |
 | /controlnet/version | √ |  |
