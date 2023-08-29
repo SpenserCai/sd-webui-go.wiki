@@ -4,13 +4,13 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 81** **Supported API Count: 34**  **Checked API Count: 13**
+ **Total API Count: 81** **Supported API Count: 35**  **Checked API Count: 18**
 
 
 | API Path | Supported | Checked |
 | :----: | :----: | :----: |
 | /sam/heartbeat | √ | √ |
-| /sdapi/v1/prompt-styles |  |  |
+| /sdapi/v1/prompt-styles | √ |  |
 | /sdapi/v1/face-restorers | √ |  |
 | /sdapi/v1/extra-batch-images | √ | √ |
 | /internal/quicksettings-hint |  |  |
@@ -39,7 +39,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/check_path_exists |  |  |
 | /infinite_image_browsing/file |  |  |
 | /infinite_image_browsing/db/expired_dirs |  |  |
-| /roop/image | √ |  |
+| /roop/image | √ | √ |
 | /infinite_image_browsing/global_setting |  |  |
 | /infinite_image_browsing/hello |  |  |
 | /sdapi/v1/extra-single-image | √ | √ |
@@ -48,8 +48,8 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/lycos |  |  |
 | /queue/status | √ |  |
 | /reset | √ | √ |
-| /sam/dino-predict | √ |  |
-| /controlnet/model_list | √ |  |
+| /sam/dino-predict | √ | √ |
+| /controlnet/model_list | √ | √ |
 | /sdapi/v1/embeddings | √ |  |
 | /sdapi/v1/memory | √ |  |
 | /infinite_image_browsing |  |  |
@@ -69,9 +69,9 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/png-info | √ | √ |
 | /sdapi/v1/script-info | √ |  |
 | /infinite_image_browsing/open_folder |  |  |
-| /roop/models | √ |  |
+| /roop/models | √ | √ |
 | /sdapi/v1/scripts | √ |  |
-| /sam/sam-predict | √ |  |
+| /sam/sam-predict | √ | √ |
 | /controlnet/version | √ |  |
 | /controlnet/detect | √ | √ |
 | /infinite_image_browsing/db/add_custom_tag |  |  |
