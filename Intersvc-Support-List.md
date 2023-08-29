@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 81** **Supported API Count: 35**  **Checked API Count: 18**
+ **Total API Count: 81** **Supported API Count: 35**  **Checked API Count: 20**
 
 
 | API Path | Supported | Checked |
@@ -43,8 +43,8 @@ This is the current support list for Intersvc, which is automatically generated 
 | /infinite_image_browsing/global_setting |  |  |
 | /infinite_image_browsing/hello |  |  |
 | /sdapi/v1/extra-single-image | √ | √ |
-| /sdapi/v1/samplers | √ |  |
-| /sdapi/v1/upscalers | √ |  |
+| /sdapi/v1/samplers | √ | √ |
+| /sdapi/v1/upscalers | √ | √ |
 | /sdapi/v1/lycos |  |  |
 | /queue/status | √ |  |
 | /reset | √ | √ |
