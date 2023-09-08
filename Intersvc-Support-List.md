@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 81** **Supported API Count: 35**  **Checked API Count: 20**
+ **Total API Count: 81** **Supported API Count: 36**  **Checked API Count: 20**
 
 
 | API Path | Supported | Checked |
@@ -61,7 +61,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sd_extra_networks/thumb |  |  |
 | /infinite_image_browsing/copy_files |  |  |
 | /internal/progress |  |  |
-| /sdapi/v1/loras |  |  |
+| /sdapi/v1/loras | √ |  |
 | /t2v/version |  |  |
 | /controlnet/settings | √ |  |
 | /sdapi/v1/interrogate |  |  |
