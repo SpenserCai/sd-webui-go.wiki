@@ -4,90 +4,91 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 81** **Supported API Count: 36**  **Checked API Count: 20**
+ **Total API Count: 82** **Supported API Count: 37**  **Checked API Count: 20**
 
 
 | API Path | Supported | Checked |
 | :----: | :----: | :----: |
-| /sam/heartbeat | √ | √ |
-| /sdapi/v1/prompt-styles | √ |  |
-| /sdapi/v1/face-restorers | √ |  |
-| /sdapi/v1/extra-batch-images | √ | √ |
-| /internal/quicksettings-hint |  |  |
-| /infinite_image_browsing/gen_info_completed |  |  |
-| /config |  |  |
-| /infinite_image_browsing/image_geninfo |  |  |
-| /infinite_image_browsing/db/basic_info |  |  |
-| /info |  |  |
-| /infinite_image_browsing/db/img_selected_custom_tag |  |  |
-| /infinite_image_browsing/files |  |  |
-| /sam/category-mask | √ |  |
-| /sam/controlnet-seg |  |  |
-| /rembg | √ | √ |
-| /deoldify/image | √ | √ |
-| /controlnet/module_list | √ | √ |
-| /infinite_image_browsing/db/search_by_substr |  |  |
-| /sdapi/v1/realesrgan-models |  |  |
-| /infinite_image_browsing/db/scanned_paths |  |  |
 | /sdapi/v1/progress | √ |  |
-| /infinite_image_browsing/move_files |  |  |
-| /sdapi/v1/cmd-flags |  |  |
-| /infinite_image_browsing/db/remove_custom_tag_from_img |  |  |
-| /t2v/api_version |  |  |
-| /sam/sam-model | √ | √ |
-| /sdapi/v1/sd-models | √ | √ |
-| /infinite_image_browsing/check_path_exists |  |  |
-| /infinite_image_browsing/file |  |  |
-| /infinite_image_browsing/db/expired_dirs |  |  |
-| /roop/image | √ | √ |
-| /infinite_image_browsing/global_setting |  |  |
-| /infinite_image_browsing/hello |  |  |
-| /sdapi/v1/extra-single-image | √ | √ |
-| /sdapi/v1/samplers | √ | √ |
-| /sdapi/v1/upscalers | √ | √ |
-| /sdapi/v1/lycos |  |  |
-| /queue/status | √ |  |
-| /reset | √ | √ |
-| /sam/dino-predict | √ | √ |
+| /infinite_image_browsing/zip |  |  |
 | /controlnet/model_list | √ | √ |
-| /sdapi/v1/embeddings | √ |  |
-| /sdapi/v1/memory | √ |  |
-| /infinite_image_browsing |  |  |
-| /startup-events |  |  |
-| /infinite_image_browsing/db/toggle_custom_tag_to_img |  |  |
-| /sdapi/v1/sd-vae | √ |  |
-| /sdapi/v1/img2img | √ | √ |
-| /infinite_image_browsing/db/get_image_tags |  |  |
-| /sd_extra_networks/thumb |  |  |
-| /infinite_image_browsing/copy_files |  |  |
+| /infinite_image_browsing/db/img_selected_custom_tag |  |  |
+| /internal/quicksettings-hint |  |  |
+| /config |  |  |
 | /internal/progress |  |  |
-| /sdapi/v1/loras | √ |  |
-| /t2v/version |  |  |
-| /controlnet/settings | √ |  |
-| /sdapi/v1/interrogate |  |  |
-| /sdapi/v1/latent-upscale-modes |  |  |
-| /sdapi/v1/png-info | √ | √ |
-| /sdapi/v1/script-info | √ |  |
-| /infinite_image_browsing/open_folder |  |  |
-| /roop/models | √ | √ |
-| /sdapi/v1/scripts | √ |  |
-| /sam/sam-predict | √ | √ |
-| /controlnet/version | √ |  |
-| /controlnet/detect | √ | √ |
+| /sdapi/v1/lycos |  |  |
+| /sdapi/v1/face-restorers | √ |  |
+| /sdapi/v1/upscalers | √ | √ |
+| /sam/dino-predict | √ | √ |
+| /sd_extra_networks/metadata |  |  |
 | /infinite_image_browsing/db/add_custom_tag |  |  |
+| /sdapi/v1/sd-vae | √ |  |
+| /sdapi/v1/hypernetworks | √ |  |
+| /sdapi/v1/script-info | √ |  |
+| /controlnet/settings | √ |  |
+| /roop/models | √ | √ |
+| /sdapi/v1/img2img | √ | √ |
+| /infinite_image_browsing/db/toggle_custom_tag_to_img |  |  |
 | /login_check |  |  |
+| /infinite_image_browsing/db/scanned_paths |  |  |
+| /sdapi/v1/cmd-flags |  |  |
+| /infinite_image_browsing/global_setting |  |  |
+| /controlnet/module_list | √ | √ |
+| /sd_extra_networks/thumb |  |  |
+| /controlnet/version | √ |  |
+| /sdapi/v1/scripts | √ |  |
+| /infinite_image_browsing/db/match_images_by_tags |  |  |
+| /sdapi/v1/extra-batch-images | √ | √ |
+| /infinite_image_browsing/db/remove_custom_tag_from_img |  |  |
+| /sdapi/v1/memory | √ |  |
+| /sdapi/v1/sd-models | √ | √ |
+| /sdapi/v1/embeddings | √ |  |
+| /sam/sam-model | √ | √ |
+| /startup-events |  |  |
+| /infinite_image_browsing |  |  |
+| /infinite_image_browsing/move_files |  |  |
+| /token |  |  |
+| /infinite_image_browsing/db/basic_info |  |  |
+| /t2v/api_version |  |  |
+| /sdapi/v1/interrogate |  |  |
+| /sd_extra_networks/get-single-card |  |  |
+| /sdapi/v1/realesrgan-models |  |  |
+| /infinite_image_browsing/file |  |  |
+| /sam/category-mask | √ |  |
+| /infinite_image_browsing/db/remove_custom_tag |  |  |
 | /user |  |  |
 | /infinite_image_browsing/mkdirs |  |  |
-| /sam/dilate-mask | √ |  |
-| /sdapi/v1/hypernetworks | √ |  |
-| /token |  |  |
 | /sdapi/v1/txt2img | √ | √ |
-| /infinite_image_browsing/zip |  |  |
-| /sd_extra_networks/metadata |  |  |
-| /infinite_image_browsing/db/remove_custom_tag |  |  |
-| /sd_extra_networks/get-single-card |  |  |
+| /infinite_image_browsing/files |  |  |
+| /reset | √ | √ |
 | /infinite_image_browsing/delete_files |  |  |
-| /infinite_image_browsing/db/match_images_by_tags |  |  |
-| /app_id | √ |  |
+| /deoldify/image | √ | √ |
+| /info |  |  |
+| /infinite_image_browsing/db/get_image_tags |  |  |
+| /infinite_image_browsing/db/expired_dirs |  |  |
+| /infinite_image_browsing/hello |  |  |
+| /sdapi/v1/loras | √ |  |
+| /infinite_image_browsing/copy_files |  |  |
+| /sdapi/v1/png-info | √ | √ |
 | /infinite_image_browsing/image-thumbnail |  |  |
+| /sam/sam-predict | √ | √ |
+| /infinite_image_browsing/image_geninfo |  |  |
+| /queue/status | √ |  |
+| /sam/controlnet-seg |  |  |
+| /roop/image | √ | √ |
+| /sdapi/v1/extra-single-image | √ | √ |
+| /sam/dilate-mask | √ |  |
+| /infinite_image_browsing/check_path_exists |  |  |
+| /sdapi/v1/prompt-styles | √ |  |
+| /sam/heartbeat | √ | √ |
+| /rembg | √ | √ |
+| /sdapi/v1/samplers | √ | √ |
+| /sdapi/v1/latent-upscale-modes |  |  |
+| /ocr/predict | √ |  |
+| /infinite_image_browsing/db/search_by_substr |  |  |
+| /app_id | √ |  |
+| /infinite_image_browsing/open_folder |  |  |
+| /t2v/version |  |  |
+| /infinite_image_browsing/gen_info_completed |  |  |
+| /controlnet/detect | √ | √ |
 
