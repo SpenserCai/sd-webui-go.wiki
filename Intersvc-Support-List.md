@@ -4,7 +4,7 @@ This is the current support list for Intersvc, which is automatically generated 
 - Supported: Whether it supports Intersvc calls
 - Checked: Whether it has been verified
 
- **Total API Count: 82** **Supported API Count: 37**  **Checked API Count: 20**
+ **Total API Count: 83** **Supported API Count: 38**  **Checked API Count: 20**
 
 
 | API Path | Supported | Checked |
@@ -43,6 +43,7 @@ This is the current support list for Intersvc, which is automatically generated 
 | /sdapi/v1/memory | √ |  |
 | /sdapi/v1/sd-models | √ | √ |
 | /sdapi/v1/embeddings | √ |  |
+| /tools/sam_area | √ |  |
 | /sam/sam-model | √ | √ |
 | /startup-events |  |  |
 | /infinite_image_browsing |  |  |
